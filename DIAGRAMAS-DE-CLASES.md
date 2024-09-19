@@ -1,3 +1,5 @@
+
+![DIAGRAMA_CLASES](https://github.com/user-attachments/assets/29b098c5-bd2d-4a7b-a30a-504c6b97a464)
 # Diagrama de Clases - Aplicación Móvil
 
 Este diagrama de clases representa la estructura principal de la aplicación móvil, mostrando las relaciones entre los usuarios, administradores, prendas, tiendas, y otras entidades clave del sistema.
