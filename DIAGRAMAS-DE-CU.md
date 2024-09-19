@@ -59,3 +59,4 @@ Este diagrama de casos de uso representa las interacciones entre los usuarios (t
 
 ## Notas
 Este diagrama refleja cómo los diferentes casos de uso se relacionan con los actores clave y muestra cómo la funcionalidad de la aplicación está organizada de forma modular, permitiendo a los usuarios interactuar de manera intuitiva con las prendas y las tiendas, mientras los administradores mantienen todo actualizado.
+![image](https://github.com/user-attachments/assets/7e8e87f7-609d-461b-b3b0-39ade6ef8adc)
