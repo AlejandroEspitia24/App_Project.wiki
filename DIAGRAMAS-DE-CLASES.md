@@ -103,3 +103,5 @@ La clase **Sistema** es la clase principal que gestiona a todos los usuarios, ad
 - **Sistema contiene Mapa**: El sistema contiene el mapa que muestra las tiendas y prendas.
 
 Este diagrama de clases muestra cómo están organizadas las entidades principales de la aplicación, sus atributos, métodos y las relaciones que existen entre ellas.
+
+
